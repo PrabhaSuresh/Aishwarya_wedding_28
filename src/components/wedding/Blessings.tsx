@@ -1,22 +1,19 @@
 import { motion } from "framer-motion";
 import OrnateDivider from "./OrnateDivider";
-
-const verses = [
-  {
-    sanskrit: "धर्मेच अर्थेच कामेच मोक्षेच नातिचरामि",
-    meaning: "In duty, prosperity, love, and liberation — I shall walk with you, never astray.",
-  },
-  {
-    sanskrit: "सहनाववतु सह नौ भुनक्तु",
-    meaning: "May we be protected together, may we be nourished together.",
-  },
-];
+import { useLang } from "./LanguageContext";
 
 export default function Blessings() {
+  const { t, lang } = useLang();
+  const tamil = lang === "ta";
+  const verses = [
+    { sanskrit: t("vow1Sanskrit"), meaning: t("vow1Meaning") },
+    { sanskrit: t("vow2Sanskrit"), meaning: t("vow2Meaning") },
+  ];
+
   return (
     <section className="text-center max-w-3xl mx-auto px-4">
-      <span className="font-cursive text-5xl md:text-6xl gradient-gold-text block">
-        Sacred Vows
+      <span className="font-cursive text-5xl md:text-6xl gradient-gold-text block leading-[1.4] pb-2">
+        {t("sacredVows")}
       </span>
       <OrnateDivider icon="om" />
       <div className="grid md:grid-cols-2 gap-6">
@@ -32,7 +29,7 @@ export default function Blessings() {
             <p className="font-tamil text-xl md:text-2xl text-maroon leading-relaxed mb-3">
               {v.sanskrit}
             </p>
-            <p className="font-serif italic text-foreground/70 text-sm md:text-base">
+            <p className={`text-foreground/70 text-sm md:text-base ${tamil ? "font-tamil" : "font-serif italic"}`}>
               — {v.meaning}
             </p>
           </motion.blockquote>

@@ -1,23 +1,23 @@
 import { motion } from "framer-motion";
-import heroBg from "@/assets/hero-bg.jpg";
-import ganesha from "@/assets/ganesha.png";
+import heroBg from "@/assets/temple-bg.jpg";
+import vel from "@/assets/vel.png";
+import { useLang } from "./LanguageContext";
 
 export default function Hero() {
+  const { t, lang } = useLang();
   const scrollToInvite = () => {
     document.getElementById("invitation-msg")?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
     <header className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background layers */}
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${heroBg})` }}
         aria-hidden
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-cream/60 via-cream/40 to-cream/90" aria-hidden />
+      <div className="absolute inset-0 bg-gradient-to-b from-cream/70 via-cream/55 to-cream/95" aria-hidden />
 
-      {/* Decorative corners */}
       <motion.div
         initial={{ opacity: 0, scale: 0.85 }}
         animate={{ opacity: 1, scale: 1 }}
@@ -27,25 +27,34 @@ export default function Hero() {
       />
       <div className="pointer-events-none absolute inset-6 md:inset-10 temple-corner" aria-hidden />
 
-      <div className="relative z-10 text-center px-6 max-w-4xl">
-        <motion.img
-          src={ganesha}
-          alt="Lord Ganesha blessing"
-          width={120}
-          height={120}
-          className="mx-auto mb-6 w-20 h-20 md:w-28 md:h-28 opacity-90"
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 0.95, y: 0 }}
-          transition={{ duration: 1 }}
-        />
+      {/* Crossed Vels at top */}
+      <motion.div
+        initial={{ opacity: 0, y: -20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1 }}
+        className="absolute top-12 md:top-16 left-1/2 -translate-x-1/2 flex items-center gap-2 z-10"
+        aria-hidden
+      >
+        <img src={vel} alt="" loading="eager" className="h-16 md:h-24 w-auto -scale-x-100 opacity-90 drop-shadow" />
+        <img src={vel} alt="" loading="eager" className="h-16 md:h-24 w-auto opacity-90 drop-shadow" />
+      </motion.div>
 
+      <div className="relative z-10 text-center px-6 max-w-4xl pt-24 md:pt-28">
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3, duration: 1 }}
-          className="font-tamil text-maroon text-base md:text-lg mb-2"
+          className={`text-maroon text-base md:text-lg mb-1 ${lang === "ta" ? "font-tamil" : "font-tamil"}`}
         >
-          ॥ श्री गणेशाय नमः ॥
+          {t("invocation")}
+        </motion.p>
+        <motion.p
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.4, duration: 1 }}
+          className="font-serif italic text-gold-deep text-sm md:text-base mb-5"
+        >
+          {t("invocationSub")}
         </motion.p>
 
         <motion.span
@@ -54,7 +63,7 @@ export default function Hero() {
           transition={{ delay: 0.5 }}
           className="block text-gold-deep tracking-[0.4em] uppercase text-xs md:text-sm font-semibold mb-6"
         >
-          Wedding Reception · 2026
+          {t("receptionTag")}
         </motion.span>
 
         <motion.p
@@ -63,7 +72,7 @@ export default function Hero() {
           transition={{ delay: 0.7, duration: 1 }}
           className="font-serif text-maroon/80 italic text-base md:text-lg max-w-md mx-auto mb-8"
         >
-          With the blessings of our parents and elders, we joyfully invite you to celebrate the beginning of our forever.
+          {t("heroIntro")}
         </motion.p>
 
         <div className="flex flex-col items-center gap-1 md:gap-2 mb-10">
@@ -71,9 +80,13 @@ export default function Hero() {
             initial={{ scale: 0.92, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ delay: 0.6, duration: 1 }}
-            className="font-cursive text-6xl md:text-9xl gradient-festive-text leading-none"
+            className={`gradient-festive-text leading-[1.25] pb-2 ${
+              lang === "ta"
+                ? "font-tamil text-5xl md:text-7xl font-bold"
+                : "font-cursive text-6xl md:text-9xl"
+            }`}
           >
-            Anandpriyan
+            {t("groomName")}
           </motion.h1>
 
           <motion.div
@@ -91,9 +104,13 @@ export default function Hero() {
             initial={{ scale: 0.92, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ delay: 1.2, duration: 1 }}
-            className="font-cursive text-6xl md:text-9xl gradient-festive-text leading-none"
+            className={`gradient-festive-text leading-[1.25] pb-2 ${
+              lang === "ta"
+                ? "font-tamil text-5xl md:text-7xl font-bold"
+                : "font-cursive text-6xl md:text-9xl"
+            }`}
           >
-            Aishwarya
+            {t("brideName")}
           </motion.h1>
         </div>
 
@@ -103,14 +120,14 @@ export default function Hero() {
           transition={{ delay: 1.5 }}
           className="flex flex-col items-center gap-6"
         >
-          <p className="font-serif text-maroon text-sm md:text-base tracking-[0.25em] uppercase">
-            28 · May · 2026 &nbsp;·&nbsp; Tiruvannamalai
+          <p className={`text-maroon text-sm md:text-base tracking-[0.2em] uppercase ${lang === "ta" ? "font-tamil" : "font-serif"}`}>
+            {t("heroDateLine")}
           </p>
           <button
             onClick={scrollToInvite}
-            className="px-10 py-3.5 border border-gold text-gold-deep font-serif tracking-widest text-xs md:text-sm uppercase rounded-full hover:bg-gradient-to-r hover:from-maroon hover:to-vermilion hover:text-cream hover:border-maroon transition-all duration-500 shadow-soft"
+            className={`px-10 py-3.5 border border-gold text-gold-deep tracking-widest text-xs md:text-sm uppercase rounded-full hover:bg-gradient-to-r hover:from-maroon hover:to-vermilion hover:text-cream hover:border-maroon transition-all duration-500 shadow-soft ${lang === "ta" ? "font-tamil" : "font-serif"}`}
           >
-            Open Invitation
+            {t("openInvitation")}
           </button>
         </motion.div>
       </div>
