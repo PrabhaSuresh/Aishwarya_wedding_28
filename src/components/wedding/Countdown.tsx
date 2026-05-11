@@ -1,15 +1,18 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import OrnateDivider from "./OrnateDivider";
+import { useLang } from "./LanguageContext";
 
 export default function Countdown({ targetDate }: { targetDate: string }) {
-  const [t, setT] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
+  const { t, lang } = useLang();
+  const tamil = lang === "ta";
+  const [time, setTime] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
 
   useEffect(() => {
     const tick = () => {
       const diff = new Date(targetDate).getTime() - Date.now();
       if (diff > 0) {
-        setT({
+        setTime({
           days: Math.floor(diff / 86400000),
           hours: Math.floor((diff / 3600000) % 24),
           minutes: Math.floor((diff / 60000) % 60),
@@ -23,20 +26,20 @@ export default function Countdown({ targetDate }: { targetDate: string }) {
   }, [targetDate]);
 
   const units = [
-    { label: "Days", value: t.days },
-    { label: "Hours", value: t.hours },
-    { label: "Minutes", value: t.minutes },
-    { label: "Seconds", value: t.seconds },
+    { label: t("days"), value: time.days },
+    { label: t("hours"), value: time.hours },
+    { label: t("minutes"), value: time.minutes },
+    { label: t("seconds"), value: time.seconds },
   ];
 
   return (
     <section className="text-center py-12">
-      <span className="font-cursive text-5xl md:text-6xl gradient-gold-text block">
-        Counting Moments
+      <span className="font-cursive text-5xl md:text-6xl gradient-gold-text block leading-[1.4] pb-2">
+        {t("countingMoments")}
       </span>
       <OrnateDivider icon="om" />
-      <h2 className="font-display text-2xl md:text-3xl text-maroon uppercase tracking-[0.3em] mb-12">
-        The Big Day Awaits
+      <h2 className={`text-2xl md:text-3xl text-maroon uppercase tracking-[0.3em] mb-12 ${tamil ? "font-tamil normal-case tracking-normal" : "font-display"}`}>
+        {t("bigDayAwaits")}
       </h2>
 
       <div className="flex justify-center gap-3 md:gap-6 flex-wrap">
@@ -56,7 +59,7 @@ export default function Countdown({ targetDate }: { targetDate: string }) {
                 {String(u.value).padStart(2, "0")}
               </span>
             </div>
-            <span className="mt-3 text-[10px] md:text-xs font-serif text-gold-deep uppercase tracking-[0.3em] font-bold">
+            <span className={`mt-3 text-[10px] md:text-xs text-gold-deep uppercase tracking-[0.3em] font-bold ${tamil ? "font-tamil normal-case tracking-widest" : "font-serif"}`}>
               {u.label}
             </span>
           </motion.div>
