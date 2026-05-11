@@ -86,7 +86,7 @@
   --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
   --font-display: "Playfair Display", Georgia, serif;
   --font-cursive: "Great Vibes", "Pinyon Script", cursive;
-  --font-tamil: "Tiro Tamil", "Noto Sans Tamil", serif;
+  --font-tamil: "Noto Serif Tamil", "Tiro Tamil", "Noto Sans Tamil", serif;
 
   --shadow-soft: 0 10px 40px -10px oklch(0.4 0.12 30 / 0.18);
   --shadow-gold: 0 0 0 1px oklch(0.72 0.135 75 / 0.3), 0 20px 50px -20px oklch(0.6 0.14 60 / 0.35);
