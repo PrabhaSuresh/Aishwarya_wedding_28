@@ -96,15 +96,15 @@ export const dict: Dict = {
   },
   craftedWith: { en: "Crafted with love · 2026", ta: "அன்போடு வடிவமைக்கப்பட்டது · 2026" },
 
-  // Murugan section
-  muruganBlessing: { en: "Blessings of Lord Murugan", ta: "முருகப் பெருமான் அருள்" },
+  // Sivan + Murugan section
+  muruganBlessing: { en: "Blessings of Shiva & Murugan", ta: "சிவன் முருகன் திருவருள்" },
   velMantra: {
-    en: "Vetri Vel · Veera Vel · Vel Muruga",
-    ta: "வெற்றி வேல் · வீர வேல் · வேல் முருகா",
+    en: "Om Namah Shivaya · Vetri Vel Muruga",
+    ta: "ஓம் நமசிவாய · வெற்றி வேல் முருகா",
   },
   muruganDesc: {
-    en: "May the divine Vel of Lord Murugan, the guardian deity of Tamil Nadu, bless this union with valour, wisdom, and eternal love.",
-    ta: "தமிழ்நாட்டின் காவல் தெய்வமான முருகப் பெருமானின் திருவேல், இந்த இணைப்பை வீரம், ஞானம், என்றென்றும் நிலைக்கும் அன்புடன் ஆசீர்வதிக்கட்டும்.",
+    en: "May Lord Shiva, the eternal Mahadeva, and his beloved son Lord Murugan — guardian deity of the Tamil land — bless this sacred union with wisdom, valour, devotion, and a love that lasts a lifetime.",
+    ta: "என்றும் நிலைத்திருக்கும் மஹாதேவன் சிவபெருமானும், தமிழகத்தின் காவல் தெய்வமான அவரது அன்பு மகன் முருகப் பெருமானும், இந்த புனித இணைப்பை ஞானம், வீரம், பக்தி, என்றென்றும் நிலைக்கும் அன்புடன் ஆசீர்வதிக்கட்டும்.",
   },
 };
 
