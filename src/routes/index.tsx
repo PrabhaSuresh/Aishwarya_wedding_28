@@ -7,7 +7,9 @@ import Blessings from "@/components/wedding/Blessings";
 import MuruganBlessing from "@/components/wedding/MuruganBlessing";
 import Petals from "@/components/wedding/Petals";
 import LanguageToggle from "@/components/wedding/LanguageToggle";
+import LanguagePicker from "@/components/wedding/LanguagePicker";
 import { LanguageProvider, useLang } from "@/components/wedding/LanguageContext";
+import { Linkedin } from "lucide-react";
 import dividerImg from "@/assets/divider.png";
 
 export const Route = createFileRoute("/")({
@@ -58,6 +60,15 @@ function Footer() {
       <p className={`mt-6 text-xs text-foreground/50 uppercase tracking-[0.3em] ${lang === "ta" ? "font-tamil normal-case tracking-widest" : ""}`}>
         {t("craftedWith")}
       </p>
+      <a
+        href="https://www.linkedin.com/in/prabha-suresh-47b6b2293/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="LinkedIn"
+        className="mt-4 inline-flex items-center justify-center w-10 h-10 rounded-full border border-gold/50 bg-gradient-to-br from-cream to-ivory text-gold-deep hover:text-cream hover:bg-gradient-to-br hover:from-maroon hover:to-vermilion hover:border-maroon shadow-soft transition-all duration-500"
+      >
+        <Linkedin size={18} strokeWidth={1.75} />
+      </a>
     </footer>
   );
 }
@@ -66,6 +77,7 @@ function WeddingInvitation() {
   return (
     <LanguageProvider>
       <main className="bg-cream min-h-screen relative overflow-x-hidden">
+        <LanguagePicker />
         <LanguageToggle />
         <Petals />
         <Hero />

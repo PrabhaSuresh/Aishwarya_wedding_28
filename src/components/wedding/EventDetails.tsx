@@ -15,7 +15,7 @@ export default function EventDetails() {
       title: t("venue"),
       content: t("venueValue"),
       sub: t("venueSub"),
-      link: "https://www.google.com/maps/place/Kasturi+Subramanian+Mahal+A%2FC/@12.2157415,79.0659135,17z",
+      link: "https://www.google.com/maps/place/Kasturi+Subramanian+Mahal+A%2FC,+1801,+Manalurpet+Rd,+Ganesapuram,+Tiruvannamalai,+Tamil+Nadu+606601/data=!4m2!3m1!1s0x3bacbfddc31bec53:0xa8b44f77e361522c",
     },
   ];
 

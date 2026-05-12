@@ -1,4 +1,4 @@
-import { createContext, useContext, useState, ReactNode } from "react";
+import { createContext, useContext, useEffect, useState, ReactNode } from "react";
 
 export type Lang = "en" | "ta";
 
@@ -19,8 +19,8 @@ export const dict: Dict = {
     ta: "திருமண வரவேற்பு · 2026",
   },
   heroIntro: {
-    en: "With the blessings of our parents, elders, and Lord Murugan of Tiruvannamalai, we joyfully invite you to celebrate the beginning of our forever.",
-    ta: "எங்கள் பெற்றோர், பெரியோர் மற்றும் திருவண்ணாமலை முருகப் பெருமானின் ஆசீர்வாதத்துடன், எங்கள் வாழ்வின் புதிய பயணத்தைக் கொண்டாட உங்களை அன்புடன் அழைக்கிறோம்.",
+    en: "With the blessings of our parents, elders, and Lord Sivan of Tiruvannamalai, we joyfully invite you to celebrate the beginning of our forever.",
+    ta: "எங்கள் பெற்றோர், பெரியோர் மற்றும் திருவண்ணாமலை அண்ணாமலையாரின் ஆசீர்வாதத்துடன், எங்கள் வாழ்வின் புதிய பயணத்தைக் கொண்டாட உங்களை அன்புடன் அழைக்கிறோம்.",
   },
   groomName: { en: "Anandpriyan", ta: "ஆனந்தப்ரியன்" },
   brideName: { en: "Aishwarya", ta: "ஐஸ்வர்யா" },
@@ -106,18 +106,47 @@ export const dict: Dict = {
     en: "May Lord Shiva, the eternal Mahadeva, and his beloved son Lord Murugan — guardian deity of the Tamil land — bless this sacred union with wisdom, valour, devotion, and a love that lasts a lifetime.",
     ta: "என்றும் நிலைத்திருக்கும் மஹாதேவன் சிவபெருமானும், தமிழகத்தின் காவல் தெய்வமான அவரது அன்பு மகன் முருகப் பெருமானும், இந்த புனித இணைப்பை ஞானம், வீரம், பக்தி, என்றென்றும் நிலைக்கும் அன்புடன் ஆசீர்வதிக்கட்டும்.",
   },
+
+  // Language picker modal
+  chooseLanguage: { en: "Choose Your Language", ta: "உங்கள் மொழியைத் தேர்ந்தெடுக்கவும்" },
+  chooseLanguageSub: {
+    en: "Please select your preferred language to view the invitation",
+    ta: "அழைப்பிதழைப் பார்க்க உங்கள் விருப்பமான மொழியைத் தேர்ந்தெடுக்கவும்",
+  },
+  english: { en: "English", ta: "English" },
+  tamil: { en: "தமிழ் (Tamil)", ta: "தமிழ்" },
 };
 
-const Ctx = createContext<{ lang: Lang; setLang: (l: Lang) => void; t: (k: keyof typeof dict) => string }>({
+const Ctx = createContext<{
+  lang: Lang;
+  setLang: (l: Lang) => void;
+  t: (k: keyof typeof dict) => string;
+  hasChosen: boolean;
+  choose: (l: Lang) => void;
+}>({
   lang: "en",
   setLang: () => {},
   t: (k) => dict[k]?.en ?? String(k),
+  hasChosen: false,
+  choose: () => {},
 });
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [lang, setLang] = useState<Lang>("en");
+  const [hasChosen, setHasChosen] = useState(false);
+
+  // Always show the picker on initial load (per-session). Toggle still works after.
+  useEffect(() => {
+    setHasChosen(false);
+  }, []);
+
+  const choose = (l: Lang) => {
+    setLang(l);
+    setHasChosen(true);
+  };
+
   const t = (k: keyof typeof dict) => dict[k]?.[lang] ?? String(k);
-  return <Ctx.Provider value={{ lang, setLang, t }}>{children}</Ctx.Provider>;
+  return <Ctx.Provider value={{ lang, setLang, t, hasChosen, choose }}>{children}</Ctx.Provider>;
 }
 
 export const useLang = () => useContext(Ctx);
