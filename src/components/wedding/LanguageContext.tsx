@@ -7,12 +7,12 @@ type Dict = Record<string, { en: string; ta: string }>;
 export const dict: Dict = {
   // Hero
   invocation: {
-    en: "॥ Om Saravana Bhava ॥",
-    ta: "॥ ஓம் சரவண பவ ॥",
+    en: "Arulmigu Sri Pannaiyamman Thunai",
+    ta: "அருள்மிகு ஸ்ரீ பச்சையப்பன் துணை",
   },
   invocationSub: {
-    en: "With the blessings of Lord Murugan",
-    ta: "முருகப் பெருமானின் அருளுடன்",
+    en: "With the divine grace of Lord Shiva & Lord Murugan",
+    ta: "சிவபெருமான் மற்றும் முருகப் பெருமானின் திருவருளுடன்",
   },
   receptionTag: {
     en: "Wedding Reception · 2026",
@@ -78,22 +78,14 @@ export const dict: Dict = {
   seconds: { en: "Seconds", ta: "விநாடி" },
 
   // Blessings
-  sacredVows: { en: "Sacred Vows", ta: "புனித வாக்குறுதிகள்" },
+  sacredVows: { en: "Sacred Tamil Blessing", ta: "திருமண வாழ்த்து" },
   vow1Sanskrit: {
-    en: "धर्मेच अर्थेच कामेच मोक्षेच नातिचरामि",
-    ta: "தர்மத்திலும், அர்த்தத்திலும், காமத்திலும், மோட்சத்திலும் உன்னை விட்டு வழுவேன்",
+    en: "அன்பும் அறனும் உடைத்தாயின் இல்வாழ்க்கை\nபண்பும் பயனும் அது.",
+    ta: "அன்பும் அறனும் உடைத்தாயின் இல்வாழ்க்கை\nபண்பும் பயனும் அது.",
   },
   vow1Meaning: {
-    en: "In duty, prosperity, love, and liberation — I shall walk with you, never astray.",
-    ta: "கடமை, செல்வம், அன்பு, விடுதலை — அனைத்திலும் உன்னோடு நடப்பேன், ஒருபோதும் விலக மாட்டேன்.",
-  },
-  vow2Sanskrit: {
-    en: "सहनाववतु सह नौ भुनक्तु",
-    ta: "ஒன்றாக காக்கப்படுவோம், ஒன்றாக ஊட்டப்படுவோம்",
-  },
-  vow2Meaning: {
-    en: "May we be protected together, may we be nourished together.",
-    ta: "நாம் ஒன்றாக காக்கப்படுவோம், ஒன்றாக போஷிக்கப்படுவோம்.",
+    en: "— If love and virtue dwell within the home, that is its true grace and its very purpose.\n(Thirukkural · 45)",
+    ta: "— அன்பும் அறமும் நிறைந்த இல்லற வாழ்க்கையே வாழ்வின் அழகும், அதன் பயனும் ஆகும்.\n(திருக்குறள் · 45)",
   },
 
   // Footer
@@ -104,15 +96,15 @@ export const dict: Dict = {
   },
   craftedWith: { en: "Crafted with love · 2026", ta: "அன்போடு வடிவமைக்கப்பட்டது · 2026" },
 
-  // Murugan section
-  muruganBlessing: { en: "Blessings of Lord Murugan", ta: "முருகப் பெருமான் அருள்" },
+  // Sivan + Murugan section
+  muruganBlessing: { en: "Blessings of Shiva & Murugan", ta: "சிவன் முருகன் திருவருள்" },
   velMantra: {
-    en: "Vetri Vel · Veera Vel · Vel Muruga",
-    ta: "வெற்றி வேல் · வீர வேல் · வேல் முருகா",
+    en: "Om Namah Shivaya · Vetri Vel Muruga",
+    ta: "ஓம் நமசிவாய · வெற்றி வேல் முருகா",
   },
   muruganDesc: {
-    en: "May the divine Vel of Lord Murugan, the guardian deity of Tamil Nadu, bless this union with valour, wisdom, and eternal love.",
-    ta: "தமிழ்நாட்டின் காவல் தெய்வமான முருகப் பெருமானின் திருவேல், இந்த இணைப்பை வீரம், ஞானம், என்றென்றும் நிலைக்கும் அன்புடன் ஆசீர்வதிக்கட்டும்.",
+    en: "May Lord Shiva, the eternal Mahadeva, and his beloved son Lord Murugan — guardian deity of the Tamil land — bless this sacred union with wisdom, valour, devotion, and a love that lasts a lifetime.",
+    ta: "என்றும் நிலைத்திருக்கும் மஹாதேவன் சிவபெருமானும், தமிழகத்தின் காவல் தெய்வமான அவரது அன்பு மகன் முருகப் பெருமானும், இந்த புனித இணைப்பை ஞானம், வீரம், பக்தி, என்றென்றும் நிலைக்கும் அன்புடன் ஆசீர்வதிக்கட்டும்.",
   },
 };
 

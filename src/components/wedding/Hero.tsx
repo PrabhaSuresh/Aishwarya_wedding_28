@@ -39,12 +39,12 @@ export default function Hero() {
         <img src={vel} alt="" loading="eager" className="h-16 md:h-24 w-auto opacity-90 drop-shadow" />
       </motion.div>
 
-      <div className="relative z-10 text-center px-6 max-w-4xl pt-24 md:pt-28">
+      <div className="relative z-10 text-center px-4 sm:px-6 max-w-4xl w-full pt-24 md:pt-28">
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3, duration: 1 }}
-          className={`text-maroon text-base md:text-lg mb-1 ${lang === "ta" ? "font-tamil" : "font-tamil"}`}
+          className={`text-maroon text-sm sm:text-base md:text-lg mb-1 break-words leading-snug ${lang === "ta" ? "font-tamil" : "font-serif italic"}`}
         >
           {t("invocation")}
         </motion.p>
@@ -52,7 +52,7 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.4, duration: 1 }}
-          className="font-serif italic text-gold-deep text-sm md:text-base mb-5"
+          className={`text-gold-deep text-xs sm:text-sm md:text-base mb-5 break-words ${lang === "ta" ? "font-tamil" : "font-serif italic"}`}
         >
           {t("invocationSub")}
         </motion.p>
@@ -61,7 +61,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.5 }}
-          className="block text-gold-deep tracking-[0.4em] uppercase text-xs md:text-sm font-semibold mb-6"
+          className={`block text-gold-deep tracking-[0.3em] sm:tracking-[0.4em] uppercase text-[10px] sm:text-xs md:text-sm font-semibold mb-6 break-words ${lang === "ta" ? "font-tamil normal-case" : ""}`}
         >
           {t("receptionTag")}
         </motion.span>
@@ -70,20 +70,20 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.7, duration: 1 }}
-          className="font-serif text-maroon/80 italic text-base md:text-lg max-w-md mx-auto mb-8"
+          className={`text-maroon/80 text-sm sm:text-base md:text-lg max-w-md mx-auto mb-8 break-words leading-relaxed ${lang === "ta" ? "font-tamil" : "font-serif italic"}`}
         >
           {t("heroIntro")}
         </motion.p>
 
-        <div className="flex flex-col items-center gap-1 md:gap-2 mb-10">
+        <div className="flex flex-col items-center gap-1 md:gap-2 mb-10 w-full">
           <motion.h1
             initial={{ scale: 0.92, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ delay: 0.6, duration: 1 }}
-            className={`gradient-festive-text leading-[1.25] pb-2 ${
+            className={`gradient-festive-text leading-[1.25] pb-2 break-words max-w-full ${
               lang === "ta"
-                ? "font-tamil text-5xl md:text-7xl font-bold"
-                : "font-cursive text-6xl md:text-9xl"
+                ? "font-tamil text-3xl sm:text-5xl md:text-7xl font-bold"
+                : "font-cursive text-5xl sm:text-7xl md:text-9xl"
             }`}
           >
             {t("groomName")}
@@ -104,10 +104,10 @@ export default function Hero() {
             initial={{ scale: 0.92, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ delay: 1.2, duration: 1 }}
-            className={`gradient-festive-text leading-[1.25] pb-2 ${
+            className={`gradient-festive-text leading-[1.25] pb-2 break-words max-w-full ${
               lang === "ta"
-                ? "font-tamil text-5xl md:text-7xl font-bold"
-                : "font-cursive text-6xl md:text-9xl"
+                ? "font-tamil text-3xl sm:text-5xl md:text-7xl font-bold"
+                : "font-cursive text-5xl sm:text-7xl md:text-9xl"
             }`}
           >
             {t("brideName")}
