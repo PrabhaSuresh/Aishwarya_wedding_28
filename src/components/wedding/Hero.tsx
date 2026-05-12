@@ -75,15 +75,15 @@ export default function Hero() {
           {t("heroIntro")}
         </motion.p>
 
-        <div className="flex flex-col items-center gap-1 md:gap-2 mb-10">
+        <div className="flex flex-col items-center gap-1 md:gap-2 mb-10 w-full">
           <motion.h1
             initial={{ scale: 0.92, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ delay: 0.6, duration: 1 }}
-            className={`gradient-festive-text leading-[1.25] pb-2 ${
+            className={`gradient-festive-text leading-[1.25] pb-2 break-words max-w-full ${
               lang === "ta"
-                ? "font-tamil text-5xl md:text-7xl font-bold"
-                : "font-cursive text-6xl md:text-9xl"
+                ? "font-tamil text-3xl sm:text-5xl md:text-7xl font-bold"
+                : "font-cursive text-5xl sm:text-7xl md:text-9xl"
             }`}
           >
             {t("groomName")}
@@ -104,10 +104,10 @@ export default function Hero() {
             initial={{ scale: 0.92, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ delay: 1.2, duration: 1 }}
-            className={`gradient-festive-text leading-[1.25] pb-2 ${
+            className={`gradient-festive-text leading-[1.25] pb-2 break-words max-w-full ${
               lang === "ta"
-                ? "font-tamil text-5xl md:text-7xl font-bold"
-                : "font-cursive text-6xl md:text-9xl"
+                ? "font-tamil text-3xl sm:text-5xl md:text-7xl font-bold"
+                : "font-cursive text-5xl sm:text-7xl md:text-9xl"
             }`}
           >
             {t("brideName")}
