@@ -7,12 +7,12 @@ type Dict = Record<string, { en: string; ta: string }>;
 export const dict: Dict = {
   // Hero
   invocation: {
-    en: "॥ Om Saravana Bhava ॥",
-    ta: "॥ ஓம் சரவண பவ ॥",
+    en: "Arulmigu Sri Pannaiyamman Thunai",
+    ta: "அருள்மிகு ஸ்ரீ பச்சையப்பன் துணை",
   },
   invocationSub: {
-    en: "With the blessings of Lord Murugan",
-    ta: "முருகப் பெருமானின் அருளுடன்",
+    en: "With the divine grace of Lord Shiva & Lord Murugan",
+    ta: "சிவபெருமான் மற்றும் முருகப் பெருமானின் திருவருளுடன்",
   },
   receptionTag: {
     en: "Wedding Reception · 2026",
