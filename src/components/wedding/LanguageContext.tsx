@@ -78,22 +78,14 @@ export const dict: Dict = {
   seconds: { en: "Seconds", ta: "விநாடி" },
 
   // Blessings
-  sacredVows: { en: "Sacred Vows", ta: "புனித வாக்குறுதிகள்" },
+  sacredVows: { en: "Sacred Tamil Blessing", ta: "திருமண வாழ்த்து" },
   vow1Sanskrit: {
-    en: "धर्मेच अर्थेच कामेच मोक्षेच नातिचरामि",
-    ta: "தர்மத்திலும், அர்த்தத்திலும், காமத்திலும், மோட்சத்திலும் உன்னை விட்டு வழுவேன்",
+    en: "அன்பும் அறனும் உடைத்தாயின் இல்வாழ்க்கை\nபண்பும் பயனும் அது.",
+    ta: "அன்பும் அறனும் உடைத்தாயின் இல்வாழ்க்கை\nபண்பும் பயனும் அது.",
   },
   vow1Meaning: {
-    en: "In duty, prosperity, love, and liberation — I shall walk with you, never astray.",
-    ta: "கடமை, செல்வம், அன்பு, விடுதலை — அனைத்திலும் உன்னோடு நடப்பேன், ஒருபோதும் விலக மாட்டேன்.",
-  },
-  vow2Sanskrit: {
-    en: "सहनाववतु सह नौ भुनक्तु",
-    ta: "ஒன்றாக காக்கப்படுவோம், ஒன்றாக ஊட்டப்படுவோம்",
-  },
-  vow2Meaning: {
-    en: "May we be protected together, may we be nourished together.",
-    ta: "நாம் ஒன்றாக காக்கப்படுவோம், ஒன்றாக போஷிக்கப்படுவோம்.",
+    en: "— If love and virtue dwell within the home, that is its true grace and its very purpose.\n(Thirukkural · 45)",
+    ta: "— அன்பும் அறமும் நிறைந்த இல்லற வாழ்க்கையே வாழ்வின் அழகும், அதன் பயனும் ஆகும்.\n(திருக்குறள் · 45)",
   },
 
   // Footer
