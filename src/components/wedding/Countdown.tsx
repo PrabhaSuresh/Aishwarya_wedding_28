@@ -33,8 +33,8 @@ export default function Countdown({ targetDate }: { targetDate: string }) {
   ];
 
   return (
-    <section className="text-center py-12">
-      <span className="font-cursive text-5xl md:text-6xl gradient-gold-text block leading-[1.4] pb-2">
+    <section className="text-center py-12 px-4">
+      <span className={`gradient-gold-text block leading-[1.5] pb-2 break-words ${tamil ? "font-tamil text-3xl sm:text-4xl md:text-5xl font-bold" : "font-cursive text-4xl sm:text-5xl md:text-6xl"}`}>
         {t("countingMoments")}
       </span>
       <OrnateDivider icon="om" />
