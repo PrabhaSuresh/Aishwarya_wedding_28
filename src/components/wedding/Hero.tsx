@@ -43,7 +43,7 @@ export default function Hero() {
         />
       </motion.div>
 
-      <div className="relative z-10 text-center px-4 sm:px-6 max-w-4xl w-full pt-24 md:pt-28">
+      <div className="relative z-10 text-center px-4 sm:px-6 max-w-4xl w-full pt-36 md:pt-48">
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
