@@ -43,7 +43,7 @@ export default function InvitationMessage() {
                 {p.label}
               </span>
             </div>
-            <p className={`text-xl md:text-2xl text-maroon mt-2 leading-relaxed ${tamil ? "font-tamil" : "font-display"}`}>
+            <p className={`text-xl md:text-2xl text-maroon mt-2 leading-relaxed ${tamil ? "font-tamil-heading" : "font-display"}`}>
               {p.names}
             </p>
           </div>
