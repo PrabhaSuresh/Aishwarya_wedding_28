@@ -34,11 +34,11 @@ export default function Countdown({ targetDate }: { targetDate: string }) {
 
   return (
     <section className="text-center py-12 px-4">
-      <span className={`gradient-gold-text block leading-[1.5] pb-2 break-words ${tamil ? "font-tamil text-3xl sm:text-4xl md:text-5xl font-bold" : "font-cursive text-4xl sm:text-5xl md:text-6xl"}`}>
+      <span className={`gradient-gold-text block leading-[1.5] pb-2 break-words ${tamil ? "font-tamil-display text-3xl sm:text-4xl md:text-5xl" : "font-cursive text-4xl sm:text-5xl md:text-6xl"}`}>
         {t("countingMoments")}
       </span>
       <OrnateDivider icon="om" />
-      <h2 className={`text-2xl md:text-3xl text-maroon uppercase tracking-[0.3em] mb-12 ${tamil ? "font-tamil normal-case tracking-normal" : "font-display"}`}>
+      <h2 className={`text-2xl md:text-3xl text-maroon uppercase tracking-[0.3em] mb-12 ${tamil ? "font-tamil-display normal-case tracking-normal" : "font-display"}`}>
         {t("bigDayAwaits")}
       </h2>
 
