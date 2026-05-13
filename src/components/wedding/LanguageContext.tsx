@@ -33,8 +33,8 @@ export const dict: Dict = {
   // Invitation
   ourStory: { en: "Our Story", ta: "எங்கள் கதை" },
   prayer: {
-    en: "॥ Vel Vel Muruga ॥",
-    ta: "॥ வேல் வேல் முருகா ॥",
+    en: "॥ Vetri Vel Muruga ॥",
+    ta: "॥ வெற்றிவேல் முருகா ॥",
   },
   inviteHeading: {
     en: "With joyful hearts and the blessings of the divine, we invite you to share in our celebration.",
@@ -46,10 +46,10 @@ export const dict: Dict = {
   },
   groomParents: { en: "Groom's Parents", ta: "மணமகன் பெற்றோர்" },
   brideParents: { en: "Bride's Parents", ta: "மணமகள் பெற்றோர்" },
-  groomParentsNames: { en: "K. Kumar & K. Latha", ta: "திரு. கு. குமார் & திருமதி. கு. லதா" },
+  groomParentsNames: { en: "K. Kumar & K. Latha", ta: "திரு. கி. குமார் & திருமதி. கு. லதா" },
   brideParentsNames: {
     en: "P. Suresh Kumar (Late) & S. Kalpana",
-    ta: "திரு. பெ. சுரேஷ் குமார் (மறைந்த) & திருமதி. சு. கல்பனா",
+    ta: "திரு.பி.சுரேஷ் குமார் (மறைந்த) & திருமதி. சு. கல்பனா",
   },
 
   // Event
