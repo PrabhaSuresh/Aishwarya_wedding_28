@@ -27,16 +27,20 @@ export default function Hero() {
       />
       <div className="pointer-events-none absolute inset-6 md:inset-10 temple-corner" aria-hidden />
 
-      {/* Crossed Vels at top */}
+      {/* Annamalaiyar (Lord Shiva of Tiruvannamalai) at top */}
       <motion.div
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1 }}
-        className="absolute top-12 md:top-16 left-1/2 -translate-x-1/2 flex items-center gap-2 z-10"
+        transition={{ duration: 1.2 }}
+        className="absolute top-8 md:top-10 left-1/2 -translate-x-1/2 flex items-center justify-center z-10"
         aria-hidden
       >
-        <img src={vel} alt="" loading="eager" className="h-16 md:h-24 w-auto -scale-x-100 opacity-90 drop-shadow" />
-        <img src={vel} alt="" loading="eager" className="h-16 md:h-24 w-auto opacity-90 drop-shadow" />
+        <img
+          src={annamalaiyar}
+          alt=""
+          loading="eager"
+          className="h-28 md:h-40 w-auto opacity-95 drop-shadow-[0_6px_18px_rgba(120,40,20,0.35)]"
+        />
       </motion.div>
 
       <div className="relative z-10 text-center px-4 sm:px-6 max-w-4xl w-full pt-24 md:pt-28">
