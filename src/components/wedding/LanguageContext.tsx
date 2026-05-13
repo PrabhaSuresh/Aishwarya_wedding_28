@@ -50,10 +50,10 @@ export const dict: Dict = {
   },
   groomParents: { en: "Groom's Parents", ta: "மணமகன் பெற்றோர்" },
   brideParents: { en: "Bride's Parents", ta: "மணமகள் பெற்றோர்" },
-  groomParentsNames: { en: "K. Kumar & K. Latha", ta: "திரு. கு. குமார் & திருமதி. கு. லதா" },
+  groomParentsNames: { en: "K. Kumar & K. Latha", ta: "திரு. கி. குமார் & திருமதி. கி. லதா" },
   brideParentsNames: {
     en: "P. Suresh Kumar (Late) & S. Kalpana",
-    ta: "திரு. பெ. சுரேஷ் குமார் (மறைந்த) & திருமதி. சு. கல்பனா",
+    ta: "திரு.பி.சுரேஷ் குமார் (மறைந்த) & திருமதி. சு. கல்பனா",
   },
 
   // Event
