@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import heroBg from "@/assets/temple-bg.jpg";
-import annamalaiyar from "@/assets/annamalaiyar.png";
+import vel from "@/assets/vel.png";
 import { useLang } from "./LanguageContext";
 
 export default function Hero() {
@@ -27,23 +27,19 @@ export default function Hero() {
       />
       <div className="pointer-events-none absolute inset-6 md:inset-10 temple-corner" aria-hidden />
 
-      {/* Annamalaiyar (Lord Shiva of Tiruvannamalai) at top */}
+      {/* Crossed Vels at top */}
       <motion.div
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1.2 }}
-        className="absolute top-8 md:top-10 left-1/2 -translate-x-1/2 flex items-center justify-center z-10"
+        transition={{ duration: 1 }}
+        className="absolute top-12 md:top-16 left-1/2 -translate-x-1/2 flex items-center gap-2 z-10"
         aria-hidden
       >
-        <img
-          src={annamalaiyar}
-          alt=""
-          loading="eager"
-          className="h-28 md:h-40 w-auto opacity-95 drop-shadow-[0_6px_18px_rgba(120,40,20,0.35)]"
-        />
+        <img src={vel} alt="" loading="eager" className="h-16 md:h-24 w-auto -scale-x-100 opacity-90 drop-shadow" />
+        <img src={vel} alt="" loading="eager" className="h-16 md:h-24 w-auto opacity-90 drop-shadow" />
       </motion.div>
 
-      <div className="relative z-10 text-center px-4 sm:px-6 max-w-4xl w-full pt-36 md:pt-48">
+      <div className="relative z-10 text-center px-4 sm:px-6 max-w-4xl w-full pt-24 md:pt-28">
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -86,7 +82,7 @@ export default function Hero() {
             transition={{ delay: 0.6, duration: 1 }}
             className={`gradient-festive-text leading-[1.25] pb-2 break-words max-w-full ${
               lang === "ta"
-                ? "font-tamil-display text-3xl sm:text-5xl md:text-7xl"
+                ? "font-tamil text-3xl sm:text-5xl md:text-7xl font-bold"
                 : "font-cursive text-5xl sm:text-7xl md:text-9xl"
             }`}
           >
@@ -110,7 +106,7 @@ export default function Hero() {
             transition={{ delay: 1.2, duration: 1 }}
             className={`gradient-festive-text leading-[1.25] pb-2 break-words max-w-full ${
               lang === "ta"
-                ? "font-tamil-display text-3xl sm:text-5xl md:text-7xl"
+                ? "font-tamil text-3xl sm:text-5xl md:text-7xl font-bold"
                 : "font-cursive text-5xl sm:text-7xl md:text-9xl"
             }`}
           >
@@ -124,14 +120,9 @@ export default function Hero() {
           transition={{ delay: 1.5 }}
           className="flex flex-col items-center gap-6"
         >
-          <div className="flex flex-col items-center gap-2 text-center">
-            <p className={`text-maroon text-sm md:text-base tracking-[0.2em] uppercase ${lang === "ta" ? "font-tamil font-semibold tracking-[0.15em]" : "font-serif"}`}>
-              {t("heroDateLine")}
-            </p>
-            <p className={`text-maroon text-sm md:text-base tracking-[0.2em] uppercase ${lang === "ta" ? "font-tamil font-semibold tracking-[0.15em]" : "font-serif"}`}>
-              {t("heroVenueLine")}
-            </p>
-          </div>
+          <p className={`text-maroon text-sm md:text-base tracking-[0.2em] uppercase ${lang === "ta" ? "font-tamil" : "font-serif"}`}>
+            {t("heroDateLine")}
+          </p>
           <button
             onClick={scrollToInvite}
             className={`px-10 py-3.5 border border-gold text-gold-deep tracking-widest text-xs md:text-sm uppercase rounded-full hover:bg-gradient-to-r hover:from-maroon hover:to-vermilion hover:text-cream hover:border-maroon transition-all duration-500 shadow-soft ${lang === "ta" ? "font-tamil" : "font-serif"}`}
