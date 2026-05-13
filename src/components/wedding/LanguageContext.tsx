@@ -25,8 +25,12 @@ export const dict: Dict = {
   groomName: { en: "Anandpriyan", ta: "ஆனந்தப்ரியன்" },
   brideName: { en: "Aishwarya", ta: "ஐஸ்வர்யா" },
   heroDateLine: {
-    en: "28 · May · 2026 · Tiruvannamalai",
-    ta: "28 · மே · 2026 · திருவண்ணாமலை",
+    en: "28 · May · 2026",
+    ta: "28 · மே · 2026",
+  },
+  heroVenueLine: {
+    en: "Tiruvannamalai",
+    ta: "திருவண்ணாமலை",
   },
   openInvitation: { en: "Open Invitation", ta: "அழைப்பிதழ் திற" },
 
