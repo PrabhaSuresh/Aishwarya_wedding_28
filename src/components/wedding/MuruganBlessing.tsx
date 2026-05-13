@@ -32,7 +32,7 @@ export default function MuruganBlessing() {
 
         <div className="flex items-center justify-center gap-2 sm:gap-4 mb-6 flex-wrap">
           <img src={vel} alt="" aria-hidden loading="lazy" className="h-10 sm:h-14 w-auto -scale-x-100 opacity-90" />
-          <p className={`gradient-festive-text leading-[1.4] pb-1 text-center break-words ${tamil ? "font-tamil text-2xl sm:text-3xl md:text-4xl font-bold" : "font-cursive text-2xl sm:text-3xl md:text-4xl"}`}>
+          <p className={`gradient-festive-text leading-[1.4] pb-1 text-center break-words ${tamil ? "font-tamil-display text-2xl sm:text-3xl md:text-4xl" : "font-cursive text-2xl sm:text-3xl md:text-4xl"}`}>
             {t("velMantra")}
           </p>
           <img src={vel} alt="" aria-hidden loading="lazy" className="h-10 sm:h-14 w-auto opacity-90" />
