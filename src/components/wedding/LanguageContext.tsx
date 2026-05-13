@@ -98,7 +98,7 @@ export const dict: Dict = {
     en: '"Two souls with but a single thought, two hearts that beat as one."',
     ta: '"ஒரே எண்ணம் கொண்ட இரு ஆன்மாக்கள், ஒரே துடிப்பில் துடிக்கும் இரு இதயங்கள்."',
   },
-  craftedWith: { en: "Crafted with love · 2026", ta: "அன்போடு வடிவமைக்கப்பட்டது · 2026" },
+  craftedWith: { en: "Crafted with love by Prabhaharan S", ta: "அன்போடு வடிவமைத்தவர் — பிரபாகரன் ச" },
 
   // Sivan + Murugan section
   muruganBlessing: { en: "Blessings of Shiva & Murugan", ta: "சிவன் முருகன் திருவருள்" },
