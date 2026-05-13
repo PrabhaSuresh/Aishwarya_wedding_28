@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import heroBg from "@/assets/temple-bg.jpg";
-import vel from "@/assets/vel.png";
+import annamalaiyar from "@/assets/annamalaiyar.png";
 import { useLang } from "./LanguageContext";
 
 export default function Hero() {
