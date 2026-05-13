@@ -86,7 +86,7 @@ export default function Hero() {
             transition={{ delay: 0.6, duration: 1 }}
             className={`gradient-festive-text leading-[1.25] pb-2 break-words max-w-full ${
               lang === "ta"
-                ? "font-tamil text-3xl sm:text-5xl md:text-7xl font-bold"
+                ? "font-tamil-display text-3xl sm:text-5xl md:text-7xl"
                 : "font-cursive text-5xl sm:text-7xl md:text-9xl"
             }`}
           >
@@ -110,7 +110,7 @@ export default function Hero() {
             transition={{ delay: 1.2, duration: 1 }}
             className={`gradient-festive-text leading-[1.25] pb-2 break-words max-w-full ${
               lang === "ta"
-                ? "font-tamil text-3xl sm:text-5xl md:text-7xl font-bold"
+                ? "font-tamil-display text-3xl sm:text-5xl md:text-7xl"
                 : "font-cursive text-5xl sm:text-7xl md:text-9xl"
             }`}
           >
