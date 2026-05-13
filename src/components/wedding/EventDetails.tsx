@@ -26,7 +26,7 @@ export default function EventDetails() {
           {t("saveDate")}
         </span>
         <OrnateDivider icon="diamond" />
-        <h2 className={`text-3xl md:text-4xl text-maroon ${tamil ? "font-tamil" : "font-display"}`}>{t("eventInfo")}</h2>
+        <h2 className={`text-3xl md:text-4xl text-maroon ${tamil ? "font-tamil-display" : "font-display"}`}>{t("eventInfo")}</h2>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -49,7 +49,7 @@ export default function EventDetails() {
             <h3 className={`text-gold-deep uppercase tracking-[0.25em] text-xs font-bold mb-3 ${tamil ? "font-tamil" : "font-serif"}`}>
               {item.title}
             </h3>
-            <p className={`text-xl md:text-2xl text-maroon font-medium leading-snug ${tamil ? "font-tamil" : "font-display"}`}>
+            <p className={`text-xl md:text-2xl text-maroon font-medium leading-snug ${tamil ? "font-tamil-heading" : "font-display"}`}>
               {item.content}
             </p>
             {item.sub && (

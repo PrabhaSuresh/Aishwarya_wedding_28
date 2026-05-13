@@ -52,12 +52,7 @@ function Footer() {
       <p className={`text-xl text-maroon/80 italic px-4 max-w-xl mx-auto ${lang === "ta" ? "font-tamil not-italic" : "font-display"}`}>
         {t("footerQuote")}
       </p>
-      <div className="mt-8 inline-block px-6 py-2 border border-gold/40 rounded-full">
-        <span className="text-gold-deep font-serif tracking-[0.3em] font-semibold text-sm">
-          PRABHAHARAN&nbsp;S
-        </span>
-      </div>
-      <p className={`mt-6 text-xs text-foreground/50 uppercase tracking-[0.3em] ${lang === "ta" ? "font-tamil normal-case tracking-widest" : ""}`}>
+      <p className={`mt-6 gradient-gold-text leading-[1.5] pb-1 px-4 ${lang === "ta" ? "font-tamil-display text-xl md:text-2xl" : "font-cursive text-2xl md:text-4xl"}`}>
         {t("craftedWith")}
       </p>
       <a

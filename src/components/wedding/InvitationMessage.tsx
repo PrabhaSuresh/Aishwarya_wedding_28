@@ -14,14 +14,14 @@ export default function InvitationMessage() {
       transition={{ duration: 0.9 }}
       className="text-center max-w-3xl mx-auto px-4"
     >
-      <span className="font-cursive text-5xl md:text-6xl gradient-gold-text block leading-[1.4] pb-2 mb-2">
+      <span className={`block leading-[1.4] pb-2 mb-2 ${tamil ? "font-tamil-display gradient-gold-text text-4xl md:text-5xl" : "font-cursive gradient-gold-text text-5xl md:text-6xl"}`}>
         {t("ourStory")}
       </span>
       <p className={`text-maroon/70 text-sm tracking-wide ${tamil ? "font-tamil" : "font-tamil"}`}>{t("prayer")}</p>
 
       <OrnateDivider icon="lotus" />
 
-      <h2 className={`text-2xl md:text-3xl text-maroon mb-8 leading-snug text-balance ${tamil ? "font-tamil" : "font-display"}`}>
+      <h2 className={`text-2xl md:text-3xl text-maroon mb-8 leading-snug text-balance ${tamil ? "font-tamil-display" : "font-display"}`}>
         {t("inviteHeading")}
       </h2>
 
@@ -43,7 +43,7 @@ export default function InvitationMessage() {
                 {p.label}
               </span>
             </div>
-            <p className={`text-xl md:text-2xl text-maroon mt-2 leading-relaxed ${tamil ? "font-tamil" : "font-display"}`}>
+            <p className={`text-xl md:text-2xl text-maroon mt-2 leading-relaxed ${tamil ? "font-tamil-heading" : "font-display"}`}>
               {p.names}
             </p>
           </div>

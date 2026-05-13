@@ -9,7 +9,7 @@ export default function MuruganBlessing() {
   const tamil = lang === "ta";
   return (
     <section className="text-center max-w-3xl mx-auto px-4">
-      <span className="font-cursive text-4xl sm:text-5xl md:text-6xl gradient-gold-text block leading-[1.4] pb-2 break-words">
+      <span className={`block leading-[1.4] pb-2 break-words gradient-gold-text ${tamil ? "font-tamil-display text-3xl sm:text-4xl md:text-5xl" : "font-cursive text-4xl sm:text-5xl md:text-6xl"}`}>
         {t("muruganBlessing")}
       </span>
       <OrnateDivider icon="om" />
@@ -32,7 +32,7 @@ export default function MuruganBlessing() {
 
         <div className="flex items-center justify-center gap-2 sm:gap-4 mb-6 flex-wrap">
           <img src={vel} alt="" aria-hidden loading="lazy" className="h-10 sm:h-14 w-auto -scale-x-100 opacity-90" />
-          <p className={`gradient-festive-text leading-[1.4] pb-1 text-center break-words ${tamil ? "font-tamil text-2xl sm:text-3xl md:text-4xl font-bold" : "font-cursive text-2xl sm:text-3xl md:text-4xl"}`}>
+          <p className={`gradient-festive-text leading-[1.4] pb-1 text-center break-words ${tamil ? "font-tamil-display text-2xl sm:text-3xl md:text-4xl" : "font-cursive text-2xl sm:text-3xl md:text-4xl"}`}>
             {t("velMantra")}
           </p>
           <img src={vel} alt="" aria-hidden loading="lazy" className="h-10 sm:h-14 w-auto opacity-90" />

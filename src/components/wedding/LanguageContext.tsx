@@ -25,16 +25,20 @@ export const dict: Dict = {
   groomName: { en: "Anandpriyan", ta: "ஆனந்தப்ரியன்" },
   brideName: { en: "Aishwarya", ta: "ஐஸ்வர்யா" },
   heroDateLine: {
-    en: "28 · May · 2026 · Tiruvannamalai",
-    ta: "28 · மே · 2026 · திருவண்ணாமலை",
+    en: "28 · May · 2026",
+    ta: "28 · மே · 2026",
+  },
+  heroVenueLine: {
+    en: "Tiruvannamalai",
+    ta: "திருவண்ணாமலை",
   },
   openInvitation: { en: "Open Invitation", ta: "அழைப்பிதழ் திற" },
 
   // Invitation
   ourStory: { en: "Our Story", ta: "எங்கள் கதை" },
   prayer: {
-    en: "॥ Vel Vel Muruga ॥",
-    ta: "॥ வேல் வேல் முருகா ॥",
+    en: "॥ Vetri Vel Muruga ॥",
+    ta: "॥ வெற்றிவேல் முருகா ॥",
   },
   inviteHeading: {
     en: "With joyful hearts and the blessings of the divine, we invite you to share in our celebration.",
@@ -46,10 +50,10 @@ export const dict: Dict = {
   },
   groomParents: { en: "Groom's Parents", ta: "மணமகன் பெற்றோர்" },
   brideParents: { en: "Bride's Parents", ta: "மணமகள் பெற்றோர்" },
-  groomParentsNames: { en: "K. Kumar & K. Latha", ta: "திரு. கு. குமார் & திருமதி. கு. லதா" },
+  groomParentsNames: { en: "K. Kumar & K. Latha", ta: "திரு. கி. குமார் & திருமதி. கி. லதா" },
   brideParentsNames: {
     en: "P. Suresh Kumar (Late) & S. Kalpana",
-    ta: "திரு. பெ. சுரேஷ் குமார் (மறைந்த) & திருமதி. சு. கல்பனா",
+    ta: "திரு.பி.சுரேஷ் குமார் (மறைந்த) & திருமதி. சு. கல்பனா",
   },
 
   // Event
@@ -94,13 +98,13 @@ export const dict: Dict = {
     en: '"Two souls with but a single thought, two hearts that beat as one."',
     ta: '"ஒரே எண்ணம் கொண்ட இரு ஆன்மாக்கள், ஒரே துடிப்பில் துடிக்கும் இரு இதயங்கள்."',
   },
-  craftedWith: { en: "Crafted with love · 2026", ta: "அன்போடு வடிவமைக்கப்பட்டது · 2026" },
+  craftedWith: { en: "Crafted with love by Prabhaharan S", ta: "அன்போடு வடிவமைத்தவர் — பிரபாகரன் ச" },
 
   // Sivan + Murugan section
   muruganBlessing: { en: "Blessings of Shiva & Murugan", ta: "சிவன் முருகன் திருவருள்" },
   velMantra: {
     en: "Om Namah Shivaya · Vetri Vel Muruga",
-    ta: "ஓம் நமசிவாய · வெற்றி வேல் முருகா",
+    ta: "ஓம் நமசிவாய · வெற்றிவேல் முருகா",
   },
   muruganDesc: {
     en: "May Lord Shiva, the eternal Mahadeva, and his beloved son Lord Murugan — guardian deity of the Tamil land — bless this sacred union with wisdom, valour, devotion, and a love that lasts a lifetime.",
