@@ -21,7 +21,7 @@ export default function InvitationMessage() {
 
       <OrnateDivider icon="lotus" />
 
-      <h2 className={`text-2xl md:text-3xl text-maroon mb-8 leading-snug text-balance ${tamil ? "font-tamil" : "font-display"}`}>
+      <h2 className={`text-2xl md:text-3xl text-maroon mb-8 leading-snug text-balance ${tamil ? "font-tamil-display" : "font-display"}`}>
         {t("inviteHeading")}
       </h2>
 
