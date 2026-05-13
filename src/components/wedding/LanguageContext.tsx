@@ -104,7 +104,7 @@ export const dict: Dict = {
   muruganBlessing: { en: "Blessings of Shiva & Murugan", ta: "சிவன் முருகன் திருவருள்" },
   velMantra: {
     en: "Om Namah Shivaya · Vetri Vel Muruga",
-    ta: "ஓம் நமசிவாய · வெற்றி வேல் முருகா",
+    ta: "ஓம் நமசிவாய · வெற்றிவேல் முருகா",
   },
   muruganDesc: {
     en: "May Lord Shiva, the eternal Mahadeva, and his beloved son Lord Murugan — guardian deity of the Tamil land — bless this sacred union with wisdom, valour, devotion, and a love that lasts a lifetime.",
