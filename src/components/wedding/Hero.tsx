@@ -124,9 +124,14 @@ export default function Hero() {
           transition={{ delay: 1.5 }}
           className="flex flex-col items-center gap-6"
         >
-          <p className={`text-maroon text-sm md:text-base tracking-[0.2em] uppercase ${lang === "ta" ? "font-tamil" : "font-serif"}`}>
-            {t("heroDateLine")}
-          </p>
+          <div className="flex flex-col items-center gap-2 text-center">
+            <p className={`text-maroon text-sm md:text-base tracking-[0.2em] uppercase ${lang === "ta" ? "font-tamil font-semibold tracking-[0.15em]" : "font-serif"}`}>
+              {t("heroDateLine")}
+            </p>
+            <p className={`text-maroon text-sm md:text-base tracking-[0.2em] uppercase ${lang === "ta" ? "font-tamil font-semibold tracking-[0.15em]" : "font-serif"}`}>
+              {t("heroVenueLine")}
+            </p>
+          </div>
           <button
             onClick={scrollToInvite}
             className={`px-10 py-3.5 border border-gold text-gold-deep tracking-widest text-xs md:text-sm uppercase rounded-full hover:bg-gradient-to-r hover:from-maroon hover:to-vermilion hover:text-cream hover:border-maroon transition-all duration-500 shadow-soft ${lang === "ta" ? "font-tamil" : "font-serif"}`}
