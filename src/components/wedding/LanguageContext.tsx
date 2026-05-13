@@ -37,8 +37,8 @@ export const dict: Dict = {
   // Invitation
   ourStory: { en: "Our Story", ta: "எங்கள் கதை" },
   prayer: {
-    en: "॥ Vel Vel Muruga ॥",
-    ta: "॥ வேல் வேல் முருகா ॥",
+    en: "॥ Vetri Vel Muruga ॥",
+    ta: "॥ வெற்றிவேல் முருகா ॥",
   },
   inviteHeading: {
     en: "With joyful hearts and the blessings of the divine, we invite you to share in our celebration.",
