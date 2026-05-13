@@ -8,7 +8,7 @@ export default function Blessings() {
 
   return (
     <section className="text-center max-w-2xl mx-auto px-4">
-      <span className="font-cursive text-4xl sm:text-5xl md:text-6xl gradient-gold-text block leading-[1.4] pb-2 break-words">
+      <span className={`block leading-[1.4] pb-2 break-words ${tamil ? "font-tamil-display gradient-gold-text text-3xl sm:text-4xl md:text-5xl" : "font-cursive gradient-gold-text text-4xl sm:text-5xl md:text-6xl"}`}>
         {t("sacredVows")}
       </span>
       <OrnateDivider icon="om" />
