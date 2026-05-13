@@ -14,7 +14,7 @@ export default function InvitationMessage() {
       transition={{ duration: 0.9 }}
       className="text-center max-w-3xl mx-auto px-4"
     >
-      <span className="font-cursive text-5xl md:text-6xl gradient-gold-text block leading-[1.4] pb-2 mb-2">
+      <span className={`block leading-[1.4] pb-2 mb-2 ${tamil ? "font-tamil-display gradient-gold-text text-4xl md:text-5xl" : "font-cursive gradient-gold-text text-5xl md:text-6xl"}`}>
         {t("ourStory")}
       </span>
       <p className={`text-maroon/70 text-sm tracking-wide ${tamil ? "font-tamil" : "font-tamil"}`}>{t("prayer")}</p>
