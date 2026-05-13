@@ -49,7 +49,7 @@ export default function EventDetails() {
             <h3 className={`text-gold-deep uppercase tracking-[0.25em] text-xs font-bold mb-3 ${tamil ? "font-tamil" : "font-serif"}`}>
               {item.title}
             </h3>
-            <p className={`text-xl md:text-2xl text-maroon font-medium leading-snug ${tamil ? "font-tamil" : "font-display"}`}>
+            <p className={`text-xl md:text-2xl text-maroon font-medium leading-snug ${tamil ? "font-tamil-heading" : "font-display"}`}>
               {item.content}
             </p>
             {item.sub && (
