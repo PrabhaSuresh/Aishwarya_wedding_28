@@ -18,7 +18,7 @@ export default function Blessings() {
         viewport={{ once: true }}
         className="paper-texture rounded-2xl p-6 sm:p-8 md:p-10 border border-gold/30 shadow-soft"
       >
-        <p className="font-tamil text-lg sm:text-xl md:text-2xl text-maroon leading-relaxed mb-4 whitespace-pre-line break-words">
+        <p className={`text-lg sm:text-xl md:text-2xl text-maroon leading-relaxed mb-4 whitespace-pre-line break-words ${tamil ? "font-tamil-heading" : "font-tamil"}`}>
           {t("vow1Sanskrit")}
         </p>
         <p className={`text-foreground/70 text-sm md:text-base whitespace-pre-line break-words ${tamil ? "font-tamil" : "font-serif italic"}`}>
